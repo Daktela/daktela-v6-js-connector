@@ -4,9 +4,14 @@ All notable changes to this project are documented in this file. The project fol
 
 ## [Unreleased]
 
+## [1.3.3] - 2026-12-02
+
+The connector's code and its runtime dependency (Axios) are unchanged from 1.3.2. This release updates development tooling only, so upgrading is optional for users of the package.
+
 ### Security
 
-- Development tooling only: `minimatch` and `glob`, pulled in by Jest, are forced to patched major versions through `overrides` (GHSA-g3hv-75wg-m249, GHSA-3g3m-2fjr-6pw4), and the lockfile is refreshed. The published package and its runtime dependencies are unchanged.
+- Development tooling only: `minimatch` and `glob`, pulled in by Jest, are forced to patched major versions through `overrides` (GHSA-g3hv-75wg-m249, GHSA-3g3m-2fjr-6pw4), and the lockfile is refreshed.
+- Development tooling only: the `overrides` floors are raised and the lockfile now resolves `glob` 14.0.6 (GHSA-qxr8-q827-836c), `minimatch` 11.0.9 (GHSA-cf2h-pxjq-68xw, GHSA-c859-jr93-m5j4, GHSA-hqmv-qgp3-jx75), and `cross-spawn` 7.1.2 (GHSA-ghv9-86vm-4v8m, Windows only). `cross-spawn` is reached through Jest's `jest-changed-files` and is now overridden as well.
 
 ## [1.3.2] - 2026-11-15
 
@@ -139,7 +144,8 @@ No existing public CRUD method signatures or exports were removed. The deprecate
 
 - Initial version of the library.
 
-[Unreleased]: https://github.com/Daktela/daktela-v6-js-connector/compare/1.3.2...HEAD
+[Unreleased]: https://github.com/Daktela/daktela-v6-js-connector/compare/1.3.3...HEAD
+[1.3.3]: https://github.com/Daktela/daktela-v6-js-connector/compare/1.3.2...1.3.3
 [1.3.2]: https://github.com/Daktela/daktela-v6-js-connector/compare/1.3.1...1.3.2
 [1.3.1]: https://github.com/Daktela/daktela-v6-js-connector/compare/1.3.0...1.3.1
 [1.3.0]: https://github.com/Daktela/daktela-v6-js-connector/compare/1.2.0...1.3.0
