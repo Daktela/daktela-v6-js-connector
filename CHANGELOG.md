@@ -4,6 +4,14 @@ All notable changes to this project are documented in this file. The project fol
 
 ## [Unreleased]
 
+## [1.3.4] - 2026-12-09
+
+The connector's code and its runtime dependency (Axios) are unchanged from 1.3.3. This release updates development tooling only, so upgrading is optional for users of the package.
+
+### Security
+
+- Development tooling only: the `minimatch` override floor is raised to `^11.0.10`, and the lockfile now resolves `minimatch` 11.0.10 (CVE-2026-141514, GHSA-3924-r96c-gp9w). The advisory is rated low severity: a prototype key could bypass cache-key weighting in minimatch's shared matcher cache.
+
 ## [1.3.3] - 2026-12-02
 
 The connector's code and its runtime dependency (Axios) are unchanged from 1.3.2. This release updates development tooling only, so upgrading is optional for users of the package.
@@ -144,7 +152,8 @@ No existing public CRUD method signatures or exports were removed. The deprecate
 
 - Initial version of the library.
 
-[Unreleased]: https://github.com/Daktela/daktela-v6-js-connector/compare/1.3.3...HEAD
+[Unreleased]: https://github.com/Daktela/daktela-v6-js-connector/compare/1.3.4...HEAD
+[1.3.4]: https://github.com/Daktela/daktela-v6-js-connector/compare/1.3.3...1.3.4
 [1.3.3]: https://github.com/Daktela/daktela-v6-js-connector/compare/1.3.2...1.3.3
 [1.3.2]: https://github.com/Daktela/daktela-v6-js-connector/compare/1.3.1...1.3.2
 [1.3.1]: https://github.com/Daktela/daktela-v6-js-connector/compare/1.3.0...1.3.1
